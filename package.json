@@ -1,0 +1,11 @@
+{
+  "name": "claude-loop-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Study-sized reimplementation of the agentic loop found in Claude Code 2.1.330",
+  "scripts": {
+    "demo": "bun run src/index.ts",
+    "test": "bun test"
+  }
+}
